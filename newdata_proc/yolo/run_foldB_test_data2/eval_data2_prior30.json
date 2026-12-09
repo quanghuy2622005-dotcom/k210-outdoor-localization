@@ -1,0 +1,33 @@
+{
+ "fold": "foldB_test_data2",
+ "video": "data2",
+ "prior_radius_m": 30.0,
+ "detection": {
+  "images": 588,
+  "tp": 2207,
+  "fp": 211,
+  "fn": 145,
+  "precision": 0.912737799834574,
+  "recall": 0.9383503401360545,
+  "center_err_px1920_median": 11.123389164102516,
+  "center_err_px1920_p95": 22.471792166080142
+ },
+ "localization": {
+  "frames": 588,
+  "solved": 480,
+  "status": {
+   "TRACK": 420,
+   "INIT": 60,
+   "LOST": 105,
+   "FEW": 3
+  },
+  "median": 3.3319625388529106,
+  "rmse": 7.418653937603855,
+  "p90": 11.349200523046523,
+  "H_mean": 12.681800678667477,
+  "H_std": 2.128197653415119,
+  "same_frames": 480,
+  "yolo_median_same": 3.3319625388529106,
+  "tracked_median_same": 2.9866230694789317
+ }
+}

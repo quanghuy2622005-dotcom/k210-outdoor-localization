@@ -1,0 +1,7 @@
+D8T4-C {'OFF': -0.33, 'sync_corr': 0.958, 'f_imu': 1374.425, 'el_std_min': 0.131, 'f_hartley': 1371.732, 'f_hartley_boot_std': 0.825, 'f_hartley_cxcy': [1371.5, 964.5, 565.0], 'n': 1550}
+f gop (trung vi, pt 5): 1390.2 | Hartley trung vi 1377.0
+delta: Data2_12 -0.56 | hieu chuan lai tren D6T3-C -0.49
+D6T3-C  n 1528 | DX 3.00 (H 12.91, dH -0.09, N -2.88) | DX d_moi 3.13 (dH -0.01) | d=0 4.03 | H biet 3.10 | S-P 10.33 | P3P 10.59
+D6T4-C  n 1647 | DX 1.38 (H 17.55, dH +0.05, N -0.75) | DX d_moi 1.41 (dH +0.14) | d=0 1.89 | H biet 1.41 | S-P 6.02 | P3P 6.38
+D6T4-B  n 1292 | DX 2.74 (H 16.93, dH -0.57, N -2.46) | DX d_moi 2.68 (dH -0.48) | d=0 2.38 | H biet 2.02 | S-P 4.73 | P3P 4.59
+D8T4-C  n 1550 | DX 1.90 (H 14.60, dH -0.15, N -0.93) | DX d_moi 1.93 (dH -0.07) | d=0 2.14 | H biet 2.01 | S-P 6.88 | P3P 7.13

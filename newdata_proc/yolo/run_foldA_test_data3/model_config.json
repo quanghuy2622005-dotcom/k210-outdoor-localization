@@ -1,0 +1,44 @@
+{
+ "classes": [
+  "planter",
+  "unused1",
+  "unused2"
+ ],
+ "input_size": [
+  224,
+  224
+ ],
+ "camera_size": [
+  320,
+  240
+ ],
+ "output_shape": [
+  24,
+  14,
+  14
+ ],
+ "anchor_num": 3,
+ "anchors": [
+  0.44999998807907104,
+  0.3799999952316284,
+  0.6000000238418579,
+  0.47999998927116394,
+  0.8199999928474426,
+  0.6200000047683716
+ ],
+ "threshold": 0.6,
+ "nms": 0.3,
+ "parameters": 99944,
+ "kmodel_bytes": 106024,
+ "best_epoch": 45,
+ "train_images": 1499,
+ "validation_images": 263,
+ "test_images": 397,
+ "epochs": 60,
+ "training_seconds": 617,
+ "notes": [
+  "Nhan tu dong tu template matching, chua duoc nguoi duyet.",
+  "1 video, 1 vi tri dung: chua chung minh tong quat hoa.",
+  "Chia train/val/test theo doan thoi gian cua cung 1 video."
+ ]
+}

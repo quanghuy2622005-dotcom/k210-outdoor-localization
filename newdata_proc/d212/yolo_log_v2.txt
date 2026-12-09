@@ -1,0 +1,12 @@
+t3d6                 P 0.99 R 1.00 det/khung 4.0 loi diem 5.8 px | giai 365/367 (99%) ghep dung 100.0% | YOLO median 1.08 m p90 1.96 H 12.8 | tay cung khung 2.70, tat ca 2.71 m
+t4d6                 P 0.99 R 1.00 det/khung 4.0 loi diem 6.7 px | giai 352/356 (99%) ghep dung 100.0% | YOLO median 1.01 m p90 1.83 H 17.7 | tay cung khung 0.58, tat ca 0.58 m
+d8                   P 0.99 R 1.00 det/khung 4.0 loi diem 6.7 px | giai 282/282 (100%) ghep dung 100.0% | YOLO median 1.11 m p90 2.34 H 14.3 | tay cung khung 2.19, tat ca 2.19 m
+t3d6toi              P 0.29 R 0.22 det/khung 3.1 loi diem 17.8 px | giai 40/316 (13%) ghep dung 20.0% | YOLO median 4.16 m p90 26.72 H 12.0 | tay cung khung 5.12, tat ca 4.81 m
+t3d6toi+tang_sang    P 0.93 R 0.77 det/khung 3.3 loi diem 11.9 px | giai 175/316 (55%) ghep dung 95.4% | YOLO median 2.74 m p90 4.90 H 12.5 | tay cung khung 4.78, tat ca 4.81 m
+t4d6toi              P 0.29 R 0.24 det/khung 3.3 loi diem 21.5 px | giai 23/352 (7%) ghep dung 4.3% | YOLO median 6.45 m p90 32.64 H 17.2 | tay cung khung 3.43, tat ca 3.56 m
+t4d6toi+tang_sang    P 0.92 R 0.85 det/khung 3.7 loi diem 14.6 px | giai 270/352 (77%) ghep dung 98.5% | YOLO median 1.78 m p90 2.53 H 17.4 | tay cung khung 3.56, tat ca 3.56 m
+c2                   P 0.00 R 0.00 det/khung 1.6 loi diem None px 
+d8xd                 P 0.64 R 0.62 det/khung 2.9 loi diem 14.0 px | giai 5/256 (2%) ghep dung 0.0% | YOLO median 2.38 m p90 7.30 H 14.8 | tay cung khung 1.29, tat ca 1.36 m
+t4d6xd               P 0.68 R 0.90 det/khung 4.0 loi diem 12.3 px | giai 274/362 (76%) ghep dung 88.3% | YOLO median 2.87 m p90 5.41 H 16.9 | tay cung khung 2.26, tat ca 2.27 m
+t4d6xdtoi            P 0.09 R 0.15 det/khung 4.9 loi diem 18.5 px | giai 56/272 (21%) ghep dung 0.0% | YOLO median 27.54 m p90 29.35 H 15.1 | tay cung khung 2.85, tat ca 2.70 m
+t4d6xdtoi+tang_sang  P 0.12 R 0.08 det/khung 2.0 loi diem 25.6 px | giai 2/272 (1%) ghep dung 0.0% | YOLO median 7.30 m p90 8.87 H 16.3 | tay cung khung 3.74, tat ca 2.70 m

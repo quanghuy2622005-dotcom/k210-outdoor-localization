@@ -1,0 +1,4 @@
+t3d6 frames 2177 dang ky duoc 2122 inlier trung vi 736 min 0
+t4d6 frames 2284 dang ky duoc 2241 inlier trung vi 536 min 0
+t4d6xd frames 1931 dang ky duoc 1899 inlier trung vi 745 min 0
+d8 frames 2150 dang ky duoc 2108 inlier trung vi 675 min 0

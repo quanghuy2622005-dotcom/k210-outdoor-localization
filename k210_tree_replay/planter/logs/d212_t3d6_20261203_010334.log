@@ -1,0 +1,21 @@
+#FLASH free 1280 KB | ['d212_t4d6_2097f297_replay.bin', 'trp_d7ffa02d_replay.bin', 'planter_40e26070ef8a.kmodel', 'd212_t3d6_a0904138_replay.bin.part', 'kpu_markers_1c5ddda6096f.kmodel', 'trp_d7ffa02d_f000.jpg', 'trp_d7ffa02d_f001.jpg', 'trp_d7ffa02d_f002.jpg', 'trp_d7ffa02d_f003.jpg', 'trp_d7ffa02d_f004.jpg', 'trp_d7ffa02d_f005.jpg', 'trp_d7ffa02d_f006.jpg', 'trp_d7ffa02d_f007.jpg', 'trp_d7ffa02d_f008.jpg', 'trp_d7ffa02d_f009.jpg', 'trp_d7ffa02d_f010.jpg', 'trp_d7ffa02d_f011.jpg', 'trp_d7ffa02d_f012.jpg', 'trp_d7ffa02d_f013.jpg', 'trp_d7ffa02d_f014.jpg', 'trp_d7ffa02d_f015.jpg', 'trp_d7ffa02d_f016.jpg', 'trp_d7ffa02d_f017.jpg', 'trp_d7ffa02d_f018.jpg', 'trp_d7ffa02d_f019.jpg', 'trp_cur.jpg', 'planter_746341e0f329.kmodel', 'freq.conf', 'main.py', 'kpu_markers_412635d3561d.kmodel']
+#HEAP kpu_net __del__
+215168
+#MODEL /flash/planter_746341e0f329.kmodel da co san sha256=746341e0f3295311dd3db286e4f7bd27059b4cddebb12e9b439090e709d6445d
+#DATA IMU gui qua USB theo tung khung (khong ghi flash)
+BUF_OK 236480
+SETUP_OK,193856
+#PIXCHECK board (230, 231, 239) (66, 69, 66) | laptop (224, 228, 232) (64, 68, 64)
+DET,31,288.6:814.7:1.00;602.6:679.2:1.00;989.7:640.9:0.99;1549.4:635.3:1.00
+REPD,31,0.0,4.6,4.9,5.2,0.4,1132.8,1147.9,4,INIT,0.880,-1.027,12.907,6.85
+#frame 31 (1/60) 14.4 s, tong 15 s
+DET,49,233.5:768.6:1.00;542.1:631.7:1.00;935.0:592.0:0.99;1483.6:589.1:1.00
+REPD,49,0.0,4.6,4.9,5.5,44.1,17.6,76.7,4,TRACK,0.543,-1.346,14.336,6.88
+#frame 49 (2/60) 14.3 s, tong 29 s
+DET,68,184.4:757.6:1.00;494.5:610.3:1.00;891.4:571.9:1.00;1440.0:558.2:1.00
+REPD,68,0.0,4.6,4.9,5.6,49.1,18.9,83.1,4,TRACK,-0.090,-3.638,13.381,4.17
+#frame 68 (3/60) 14.4 s, tong 44 s
+DET,86,227.1:758.6:1.00;531.2:611.7:1.00;930.3:571.9:1.00;1478.9:554.5:1.00
+REPD,86,0.0,4.6,4.9,5.2,46.5,22.5,83.7,4,TRACK,1.325,0.981,11.581,8.70
+#frame 86 (4/60) 14.3 s, tong 58 s
+TEARDOWN_OK,163840

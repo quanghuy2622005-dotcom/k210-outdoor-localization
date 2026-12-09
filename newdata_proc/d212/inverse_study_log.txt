@@ -1,0 +1,70 @@
+
+=== PHAN 1: tinh xac dinh (hinh hoc that, quan sat mo phong) ===
+A  biet du tu the (K, R, C) + mat phang                        an  6  pt  6  hang  6  thieu 0  s_min 3.86
+B  1 diem dung, IMU trong luc, chua biet ψ                     an  7  pt  6  hang  6  thieu 1  s_min 3.86
+B+ 1 diem dung, IMU, ψ, + 1 moc tham chieu da biet             an  5  pt  6  hang  5  thieu 0  s_min 3.86
+C  1 tam, 3 khung quay, IMU (ψ moi khung)                      an  9  pt 18  hang  8  thieu 1  s_min 6.69
+C- 1 tam, 3 khung quay, KHONG IMU                              an 15  pt 18  hang 12  thieu 3  s_min 8.19
+D1 D6 H13 + D6 H17.5 (cung E,N), IMU, + δ chung                an  9  pt 12  hang  8  thieu 1  s_min 1.02
+D2 D6 + D8, IMU, + δ chung                                     an  9  pt 12  hang  9  thieu 0  s_min 0.808
+D3 D6 + D8, KHONG IMU, moc tren mat phang                      an 12  pt 12  hang 12  thieu 0  s_min 0.177
+D4 D6H13 + D6H17.5 + D8, KHONG IMU, z moc tu do                an 18  pt 18  hang 18  thieu 0  s_min 0.00575
+D5 D6 + diem dung gia dinh ben kia (giao ~90°), IMU, + δ       an  9  pt 12  hang  9  thieu 0  s_min 3.56
+F  1 diem dung, IMU, z moc tu do (khong gia thiet mat dat)     an 10  pt  6  hang  6  thieu 4  s_min 22.9
+
+=== PHAN 2: du lieu THAT, khong dung toa do moc ===
+δ khong ban do (D6T3 vs D6T4 cung tam xa): 1.51°  | tam xa D6T3 {'C1': 45.4, 'C2': 61.3, 'C3': 61.2} | D6T4 {'C1': 44.8, 'C2': 61.3, 'C3': 61.7}
+   do nhay δ_mf theo sai so do cao: {'H3+0.3 H4+0.0': 2.86, 'H3+0.0 H4+0.3': 0.63, 'H3+0.3 H4+0.3': 1.84}
+
+D6T3 (t3d6, H 13.00)  tam xa gmap {'C1': 51.4, 'C2': 73.2, 'C3': 73.6}
+   khoang cach cap  gmap: {'C1-C2': 32.08, 'C1-C3': 48.27, 'C2-C3': 23.83}  GNSS: -
+   δ=0                            cap {'C1-C2': 31.4, 'C1-C3': 46.05, 'C2-C3': 22.23}  (std khung {'C1-C2': 0.81, 'C1-C3': 1.0, 'C2-C3': 0.45})  tam xa {'C1': 50.2, 'C2': 70.8, 'C3': 69.9}
+   δ_mf=1.51                      cap {'C1-C2': 26.45, 'C1-C3': 40.48, 'C2-C3': 19.44}  (std khung {'C1-C2': 0.57, 'C1-C3': 0.74, 'C2-C3': 0.34})  tam xa {'C1': 45.4, 'C2': 61.3, 'C3': 61.2}
+   δ_banco=-0.56 (ro ri ban do)   cap {'C1-C2': 33.72, 'C1-C3': 48.58, 'C2-C3': 23.5}  (std khung {'C1-C2': 0.94, 'C1-C3': 1.13, 'C2-C3': 0.51})  tam xa {'C1': 52.3, 'C2': 75.1, 'C3': 73.8}
+
+D6T4 (t4d6, H 17.50)  tam xa gmap {'C1': 51.4, 'C2': 73.2, 'C3': 73.6}
+   khoang cach cap  gmap: {'C1-C2': 32.08, 'C1-C3': 48.27, 'C2-C3': 23.83}  GNSS: -
+   δ=0                            cap {'C1-C2': 30.21, 'C1-C3': 45.08, 'C2-C3': 21.83}  (std khung {'C1-C2': 0.8, 'C1-C3': 0.92, 'C2-C3': 0.45})  tam xa {'C1': 48.2, 'C2': 68.3, 'C3': 68.4}
+   δ_mf=1.51                      cap {'C1-C2': 26.61, 'C1-C3': 40.85, 'C2-C3': 19.78}  (std khung {'C1-C2': 0.61, 'C1-C3': 0.72, 'C2-C3': 0.36})  tam xa {'C1': 44.8, 'C2': 61.3, 'C3': 61.7}
+   δ_banco=-0.56 (ro ri ban do)   cap {'C1-C2': 31.81, 'C1-C3': 46.9, 'C2-C3': 22.7}  (std khung {'C1-C2': 0.9, 'C1-C3': 1.01, 'C2-C3': 0.49})  tam xa {'C1': 49.6, 'C2': 71.2, 'C3': 71.2}
+
+D8T4 (d8, H 14.75)  tam xa gmap {'C1': 69.2, 'C2': 80.5, 'C3': 71.8}
+   khoang cach cap  gmap: {'C1-C2': 32.08, 'C1-C3': 48.27, 'C2-C3': 23.83}  GNSS: -
+   δ=0                            cap {'C1-C2': 31.21, 'C1-C3': 46.74, 'C2-C3': 22.47}  (std khung {'C1-C2': 0.82, 'C1-C3': 1.03, 'C2-C3': 0.63})  tam xa {'C1': 68.1, 'C2': 78.2, 'C3': 69.8}
+   δ_mf=1.51                      cap {'C1-C2': 27.15, 'C1-C3': 41.76, 'C2-C3': 19.42}  (std khung {'C1-C2': 0.61, 'C1-C3': 0.81, 'C2-C3': 0.45})  tam xa {'C1': 60.6, 'C2': 68.0, 'C3': 61.8}
+   δ_banco=-0.56 (ro ri ban do)   cap {'C1-C2': 33.09, 'C1-C3': 48.92, 'C2-C3': 23.9}  (std khung {'C1-C2': 0.93, 'C1-C3': 1.13, 'C2-C3': 0.72})  tam xa {'C1': 71.4, 'C2': 82.7, 'C3': 73.3}
+
+D6T4 (t4d6xd, H 17.50)  tam xa gmap {'B1': 81.6, 'B2': 66.6, 'B3': 52.4}
+   khoang cach cap  gmap: {'B1-B2': 33.08, 'B1-B3': 54.54, 'B2-B3': 23.46}  GNSS: {'B1-B2': 32.12, 'B1-B3': 61.08, 'B2-B3': 29.2}
+   δ=0                            cap {'B1-B2': 32.29, 'B1-B3': 53.68, 'B2-B3': 23.31}  (std khung {'B1-B2': 0.85, 'B1-B3': 1.3, 'B2-B3': 0.5})  tam xa {'B1': 78.8, 'B2': 64.1, 'B3': 50.1}
+   δ_mf=1.51                      cap {'B1-B2': 28.86, 'B1-B3': 48.05, 'B2-B3': 20.79}  (std khung {'B1-B2': 0.71, 'B1-B3': 1.07, 'B2-B3': 0.4})  tam xa {'B1': 70.5, 'B2': 58.0, 'B3': 46.5}
+   δ_banco=-0.56 (ro ri ban do)   cap {'B1-B2': 33.78, 'B1-B3': 56.13, 'B2-B3': 24.42}  (std khung {'B1-B2': 0.92, 'B1-B3': 1.41, 'B2-B3': 0.55})  tam xa {'B1': 82.4, 'B2': 66.6, 'B3': 51.6}
+
+D8T4 (d8xd, H 14.75)  tam xa gmap {'B1': 71.2, 'B2': 46.3, 'B3': 26.2}
+   khoang cach cap  gmap: {'B1-B2': 33.08, 'B1-B3': 54.54, 'B2-B3': 23.46}  GNSS: {'B1-B2': 32.12, 'B1-B3': 61.08, 'B2-B3': 29.2}
+   δ=0                            cap {'B1-B2': 32.72, 'B1-B3': 53.7, 'B2-B3': 22.78}  (std khung {'B1-B2': 0.95, 'B1-B3': 1.4, 'B2-B3': 0.49})  tam xa {'B1': 70.3, 'B2': 45.1, 'B3': 25.5}
+   δ_mf=1.51                      cap {'B1-B2': 28.4, 'B1-B3': 47.23, 'B2-B3': 20.46}  (std khung {'B1-B2': 0.77, 'B1-B3': 1.13, 'B2-B3': 0.4})  tam xa {'B1': 62.6, 'B2': 41.4, 'B3': 24.1}
+   δ_banco=-0.56 (ro ri ban do)   cap {'B1-B2': 34.67, 'B1-B3': 56.64, 'B2-B3': 23.76}  (std khung {'B1-B2': 1.04, 'B1-B3': 1.53, 'B2-B3': 0.53})  tam xa {'B1': 73.8, 'B2': 46.6, 'B3': 26.0}
+
+C2T2 (c2, H 6.10)  tam xa gmap {'Đ1': 44.4, 'Đ2': 60.1, 'Đ3': 60.7}
+   khoang cach cap  gmap: {'Đ1-Đ2': 16.73, 'Đ1-Đ3': 35.38, 'Đ2-Đ3': 30.07}  GNSS: {'Đ1-Đ2': 17.44, 'Đ1-Đ3': 37.36, 'Đ2-Đ3': 30.55}
+   δ=0                            cap {'Đ1-Đ2': 19.74, 'Đ1-Đ3': 35.34, 'Đ2-Đ3': 29.32}  (std khung {'Đ1-Đ2': 1.87, 'Đ1-Đ3': 2.15, 'Đ2-Đ3': 1.59})  tam xa {'Đ1': 39.9, 'Đ2': 58.9, 'Đ3': 59.6}
+   δ_mf=1.51                      cap {'Đ1-Đ2': 13.64, 'Đ1-Đ3': 27.93, 'Đ2-Đ3': 23.49}  (std khung {'Đ1-Đ2': 1.01, 'Đ1-Đ3': 1.35, 'Đ2-Đ3': 1.0})  tam xa {'Đ1': 34.2, 'Đ2': 47.1, 'Đ3': 47.8}
+   δ_banco=-0.56 (ro ri ban do)   cap {'Đ1-Đ2': 23.16, 'Đ1-Đ3': 39.23, 'Đ2-Đ3': 32.28}  (std khung {'Đ1-Đ2': 2.45, 'Đ1-Đ3': 2.67, 'Đ2-Đ3': 1.95})  tam xa {'Đ1': 42.6, 'Đ2': 65.0, 'Đ3': 65.5}
+
+=== PHAN 3: Monte Carlo (MO PHONG tren hinh hoc that, khong phai ket qua thuc nghiem) ===
+-- muc nhieu: hien tai (diem dung gmap σ1 m, H σ0.3 m, nghieng σ0.3°, 2 px)
+   S1 1 diem dung D6H13 + 1 moc tham chieu (σ ban do 1 m)       trung vi 2.49 m  p90 5.75 m  <1 m: 7%
+   S2 D6H13 + D8 (giao ~21°), khong ban do                      trung vi 5.19 m  p90 10.20 m  <1 m: 3%
+   S3 D6H13 + D6H17 + D8, khong ban do                          trung vi 5.84 m  p90 12.73 m  <1 m: 2%
+   S4 D6H13 + diem dung ben kia ho (giao ~90°), khong ban do    trung vi 1.74 m  p90 3.57 m  <1 m: 22%
+-- muc nhieu: diem dung RTK (σ5 cm, H σ5 cm), nghieng σ0.3°
+   S1 1 diem dung D6H13 + 1 moc tham chieu (σ ban do 1 m)       trung vi 2.30 m  p90 4.26 m  <1 m: 11%
+   S2 D6H13 + D8 (giao ~21°), khong ban do                      trung vi 3.22 m  p90 6.90 m  <1 m: 5%
+   S3 D6H13 + D6H17 + D8, khong ban do                          trung vi 4.29 m  p90 9.87 m  <1 m: 5%
+   S4 D6H13 + diem dung ben kia ho (giao ~90°), khong ban do    trung vi 0.98 m  p90 2.15 m  <1 m: 50%
+-- muc nhieu: RTK + nghieng σ0.1° (δ hieu chuan tot)
+   S1 1 diem dung D6H13 + 1 moc tham chieu (σ ban do 1 m)       trung vi 1.40 m  p90 2.70 m  <1 m: 30%
+   S2 D6H13 + D8 (giao ~21°), khong ban do                      trung vi 1.54 m  p90 3.25 m  <1 m: 28%
+   S3 D6H13 + D6H17 + D8, khong ban do                          trung vi 1.58 m  p90 3.82 m  <1 m: 25%
+   S4 D6H13 + diem dung ben kia ho (giao ~90°), khong ban do    trung vi 0.47 m  p90 0.90 m  <1 m: 93%

@@ -1,0 +1,4 @@
+d8xd                 P 0.64 R 0.62 det/khung 2.9 loi diem 14.0 px | giai 5/256 (2%) ghep dung 0.0% | YOLO median 1.76 m p90 6.06 H 14.8 | tay cung khung 3.97, tat ca 4.04 m
+t4d6xd               P 0.68 R 0.90 det/khung 4.0 loi diem 12.3 px | giai 281/362 (78%) ghep dung 85.4% | YOLO median 3.64 m p90 28.23 H 17.1 | tay cung khung 3.03, tat ca 3.04 m
+t4d6xdtoi            P 0.09 R 0.15 det/khung 4.9 loi diem 18.5 px | giai 53/272 (19%) ghep dung 0.0% | YOLO median 27.58 m p90 29.79 H 15.4 | tay cung khung 3.53, tat ca 3.46 m
+t4d6xdtoi+tang_sang  P 0.12 R 0.08 det/khung 2.0 loi diem 25.6 px | giai 2/272 (1%) ghep dung 0.0% | YOLO median 7.96 m p90 9.57 H 16.3 | tay cung khung 4.51, tat ca 3.46 m

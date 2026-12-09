@@ -1,0 +1,42 @@
+
+==== nhom moc C (chau cay) | video ['D6T3(t3d6, H 13.00, 40 khung)', 'D6T4(t4d6, H 17.50, 40 khung)', 'D8T4(d8, H 14.75, 40 khung)']
+khoang cach giua moc theo gmap: {'C1-C2': 32.08, 'C1-C3': 48.27, 'C2-C3': 23.83}
+  M1 1 video D6T3/t3d6 δ=-0.56 (ban co)  sai so vs gmap (moc tham chieu -> cac moc con lai): {'C1': {'C2': 2.21, 'C3': 0.81}, 'C2': {'C1': 1.42, 'C3': 0.64}, 'C3': {'C1': 1.2, 'C2': 1.84}}
+  M2 1 video D6T3/t3d6 δ=-0.56 (ban co)  xoay khop 3 moc gmap, sai so tung moc: {'C1': 1.22, 'C2': 1.81, 'C3': 0.23}
+  M1 1 video D6T4/t4d6 δ=-0.56 (ban co)  sai so vs gmap (moc tham chieu -> cac moc con lai): {'C1': {'C2': 2.32, 'C3': 2.84}, 'C2': {'C1': 1.72, 'C3': 2.78}, 'C3': {'C1': 1.63, 'C2': 2.12}}
+  M2 1 video D6T4/t4d6 δ=-0.56 (ban co)  xoay khop 3 moc gmap, sai so tung moc: {'C1': 1.64, 'C2': 2.11, 'C3': 2.75}
+  M1 1 video D8T4/d8 δ=-0.56 (ban co)  sai so vs gmap (moc tham chieu -> cac moc con lai): {'C1': {'C2': 3.64, 'C3': 2.65}, 'C2': {'C1': 4.37, 'C3': 2.49}, 'C3': {'C1': 4.6, 'C2': 3.87}}
+  M2 1 video D8T4/d8 δ=-0.56 (ban co)  xoay khop 3 moc gmap, sai so tung moc: {'C1': 4.39, 'C2': 3.63, 'C3': 2.36}
+  M1 1 video D6T3/t3d6 δ=0  sai so vs gmap (moc tham chieu -> cac moc con lai): {'C1': {'C2': 2.89, 'C3': 4.17}, 'C2': {'C1': 1.4, 'C3': 4.13}, 'C3': {'C1': 1.16, 'C2': 2.58}}
+  M2 1 video D6T3/t3d6 δ=0  xoay khop 3 moc gmap, sai so tung moc: {'C1': 1.18, 'C2': 2.57, 'C3': 4.09}
+  M1 1 video D6T4/t4d6 δ=0  sai so vs gmap (moc tham chieu -> cac moc con lai): {'C1': {'C2': 5.16, 'C3': 5.67}, 'C2': {'C1': 3.07, 'C3': 5.61}, 'C3': {'C1': 3.02, 'C2': 5.06}}
+  M2 1 video D6T4/t4d6 δ=0  xoay khop 3 moc gmap, sai so tung moc: {'C1': 3.01, 'C2': 5.06, 'C3': 5.6}
+  M1 1 video D8T4/d8 δ=0  sai so vs gmap (moc tham chieu -> cac moc con lai): {'C1': {'C2': 0.98, 'C3': 1.9}, 'C2': {'C1': 1.11, 'C3': 1.74}, 'C3': {'C1': 1.73, 'C2': 1.6}}
+  M2 1 video D8T4/d8 δ=0  xoay khop 3 moc gmap, sai so tung moc: {'C1': 1.2, 'C2': 1.0, 'C3': 1.56}
+  M3 BA IMU z=0.5: sai so vs gmap {'C1': 5.13, 'C2': 8.83, 'C3': 8.92} | δ 0.89° | rms 6.6 px | σ(BA) [[0.15, 0.31], [0.38, 0.39], [0.44, 0.29]] | lech giua cac lan khoi tao 0.000 m
+     khoang cach giua moc: {'C1-C2': 28.39, 'C1-C3': 43.14, 'C2-C3': 20.69}  Z: 
+  M3 BA IMU z tu do: sai so vs gmap {'C1': 8.57, 'C2': 10.84, 'C3': 10.35} | δ -0.98° | rms 5.8 px | σ(BA) [[0.31, 0.36, 0.19], [0.38, 0.62, 0.22], [0.54, 0.54, 0.19]] | lech giua cac lan khoi tao 0.000 m
+     khoang cach giua moc: {'C1-C2': 29.06, 'C1-C3': 43.54, 'C2-C3': 20.64}  Z: {'C1': 2.78, 'C2': 2.76, 'C3': 2.32}
+  M3 BA IMU cap t3d6+d8: sai so vs gmap {'C1': 3.96, 'C2': 5.06, 'C3': 5.8} | δ 0.03 | σ [[0.28, 0.43], [0.64, 0.5], [0.66, 0.33]]
+  M3 BA IMU cap t4d6+d8: sai so vs gmap {'C1': 5.59, 'C2': 8.77, 'C3': 8.79} | δ 0.82 | σ [[0.16, 0.4], [0.46, 0.51], [0.54, 0.38]]
+  M3 BA IMU cap t3d6+t4d6: sai so vs gmap {'C1': 6.17, 'C2': 12.15, 'C3': 12.49} | δ 1.47 | σ [[0.25, 0.1], [0.5, 0.02], [0.46, 0.14]]
+  M4 BA khong IMU z=0.5: sai so vs gmap {'C1': 4.96, 'C2': 7.4, 'C3': 7.48} | rms 1.2 px | σ [[0.18, 0.39], [0.47, 0.53], [0.6, 0.39]] | lech khoi tao 0.000 m
+  M4 BA khong IMU z tu do: sai so vs gmap {'C1': 68.34, 'C2': 193.07, 'C3': 164.05} | rms 0.5 px | σ [[0.78, 1.94, 0.43], [3.82, 10.39, 3.71], [3.58, 5.99, 3.43]] | lech khoi tao 0.000 m
+
+==== nhom moc B (cay trong bon) | video ['D6T4(t4d6xd, H 17.50, 40 khung)', 'D8T4(d8xd, H 14.75, 40 khung)']
+khoang cach giua moc theo gmap: {'B1-B2': 33.08, 'B1-B3': 54.54, 'B2-B3': 23.46}
+  M1 1 video D6T4/t4d6xd δ=-0.56 (ban co)  sai so vs gmap (moc tham chieu -> cac moc con lai): {'B1': {'B2': 0.8, 'B3': 1.91}, 'B2': {'B1': 0.6, 'B3': 1.73}, 'B3': {'B1': 1.92, 'B2': 1.29}}
+  M2 1 video D6T4/t4d6xd δ=-0.56 (ban co)  xoay khop 3 moc gmap, sai so tung moc: {'B1': 0.6, 'B2': 0.67, 'B3': 1.73}
+  M1 1 video D8T4/d8xd δ=-0.56 (ban co)  sai so vs gmap (moc tham chieu -> cac moc con lai): {'B1': {'B2': 1.55, 'B3': 2.51}, 'B2': {'B1': 3.03, 'B3': 2.22}, 'B3': {'B1': 4.3, 'B2': 1.43}}
+  M2 1 video D8T4/d8xd δ=-0.56 (ban co)  xoay khop 3 moc gmap, sai so tung moc: {'B1': 2.49, 'B2': 1.15, 'B3': 2.36}
+  M1 1 video D6T4/t4d6xd δ=0  sai so vs gmap (moc tham chieu -> cac moc con lai): {'B1': {'B2': 3.26, 'B3': 3.25}, 'B2': {'B1': 3.42, 'B3': 3.13}, 'B3': {'B1': 3.92, 'B2': 3.42}}
+  M2 1 video D6T4/t4d6xd δ=0  xoay khop 3 moc gmap, sai so tung moc: {'B1': 3.4, 'B2': 3.22, 'B3': 3.14}
+  M1 1 video D8T4/d8xd δ=0  sai so vs gmap (moc tham chieu -> cac moc con lai): {'B1': {'B2': 2.72, 'B3': 2.94}, 'B2': {'B1': 2.13, 'B3': 2.72}, 'B3': {'B1': 3.51, 'B2': 2.64}}
+  M2 1 video D8T4/d8xd δ=0  xoay khop 3 moc gmap, sai so tung moc: {'B1': 1.36, 'B2': 2.54, 'B3': 2.83}
+  M3 BA IMU z=0.0: sai so vs gmap {'B1': 10.66, 'B2': 8.51, 'B3': 5.86} | δ 0.76° | rms 6.4 px | σ(BA) [[0.39, 0.38], [0.13, 0.29], [0.07, 0.14]] | lech giua cac lan khoi tao 0.000 m
+     khoang cach giua moc: {'B1-B2': 30.54, 'B1-B3': 50.61, 'B2-B3': 21.73}  Z: 
+     so voi GNSS: {'B1': 10.41, 'B2': 3.4, 'B3': 4.52} | gmap vs GNSS: {'B1': 5.08, 'B2': 9.19, 'B3': 4.54}
+  M3 BA IMU z tu do: sai so vs gmap {'B1': 8.44, 'B2': 6.99, 'B3': 5.03} | δ 1.06° | rms 6.3 px | σ(BA) [[1.16, 1.21, 0.51], [0.52, 0.8, 0.46], [0.47, 0.36, 0.46]] | lech giua cac lan khoi tao 0.000 m
+     khoang cach giua moc: {'B1-B2': 32.09, 'B1-B3': 53.14, 'B2-B3': 22.82}  Z: {'B1': -1.1, 'B2': -0.9, 'B3': -0.59}
+     so voi GNSS: {'B1': 7.21, 'B2': 2.78, 'B3': 4.31} | gmap vs GNSS: {'B1': 5.08, 'B2': 9.19, 'B3': 4.54}
+  M4 BA khong IMU z=0.0: sai so vs gmap {'B1': 9.93, 'B2': 4.08, 'B3': 1.99} | rms 0.7 px | σ [[1.66, 1.48], [0.38, 1.06], [0.1, 0.47]] | lech khoi tao 31.429 m

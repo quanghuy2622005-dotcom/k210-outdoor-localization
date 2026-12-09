@@ -1,0 +1,64 @@
+c2      H 6.1 dist [44.4, 60.1, 60.7] az_span 35 do  R_ngoai 18 m, camera cach duong tron ngoai tiep 31.4 m | DOP m/px: de_xuat 0.218  co_dinh_H 0.182  P3P 0.237 | m/do nghieng [1.27 0.35] | m/m ban do 2.63
+d8      H 14.8 dist [69.2, 80.5, 71.8] az_span 40 do  R_ngoai 27 m, camera cach duong tron ngoai tiep 25.6 m | DOP m/px: de_xuat 0.363  co_dinh_H 0.359  P3P 0.811 | m/do nghieng [4.99 0.25] | m/m ban do 1.93
+d8xd    H 14.8 dist [71.2, 46.3, 26.2] az_span 42 do  R_ngoai 53 m, camera cach duong tron ngoai tiep 6.9 m | DOP m/px: de_xuat 0.088  co_dinh_H 0.042  P3P 0.451 | m/do nghieng [1.02 1.51] | m/m ban do 0.90
+t3d6    H 13.0 dist [51.4, 73.2, 73.6] az_span 41 do  R_ngoai 27 m, camera cach duong tron ngoai tiep 20.2 m | DOP m/px: de_xuat 0.281  co_dinh_H 0.177  P3P 0.692 | m/do nghieng [4.02 2.03] | m/m ban do 1.48
+t4d6    H 17.5 dist [51.4, 73.2, 73.6] az_span 41 do  R_ngoai 27 m, camera cach duong tron ngoai tiep 20.2 m | DOP m/px: de_xuat 0.229  co_dinh_H 0.145  P3P 0.731 | m/do nghieng [3.11 1.86] | m/m ban do 1.24
+t4d6xd  H 17.5 dist [81.6, 66.6, 52.4] az_span 41 do  R_ngoai 53 m, camera cach duong tron ngoai tiep 16.5 m | DOP m/px: de_xuat 0.250  co_dinh_H 0.138  P3P 1.245 | m/do nghieng [3.58 2.1 ] | m/m ban do 1.14
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+newdata_proc\d212_montecarlo.py:63: RuntimeWarning: All-NaN slice encountered
+  for k in out: out[k].append(float(np.nanmedian(e[k])))
+chi_px_1           c2 0.15[0.11-0.19]/P3P 0.2 d8 0.26[0.19-0.34]/P3P 0.6 d8xd 0.06[0.05-0.08]/P3P 0.3 t3d6 0.20[0.14-0.26]/P3P 0.5 t4d6 0.16[0.13-0.20]/P3P 0.5 t4d6xd 0.17[0.14-0.24]/P3P 0.8
+chi_px_2           c2 0.30[0.23-0.38]/P3P 0.3 d8 0.52[0.38-0.66]/P3P 1.1 d8xd 0.13[0.10-0.16]/P3P 0.6 t3d6 0.40[0.30-0.52]/P3P 1.0 t4d6 0.32[0.25-0.41]/P3P 1.0 t4d6xd 0.35[0.27-0.44]/P3P 1.7
+chi_px_6           c2 0.90[0.71-1.16]/P3P 1.0 d8 1.53[1.15-2.03]/P3P 3.4 d8xd 0.40[0.30-0.51]/P3P 1.8 t3d6 1.17[0.86-1.55]/P3P 2.8 t4d6 0.95[0.74-1.24]/P3P 3.0 t4d6xd 1.06[0.79-1.40]/P3P 5.0
+chi_tilt_0.25      c2 0.23[0.09-0.48]/P3P 0.0 d8 0.85[0.36-2.11]/P3P 0.0 d8xd 0.29[0.12-0.77]/P3P 0.0 t3d6 0.69[0.31-1.68]/P3P 0.0 t4d6 0.66[0.26-1.46]/P3P 0.0 t4d6xd 0.70[0.30-1.67]/P3P 0.0
+chi_tilt_0.5       c2 0.42[0.13-1.01]/P3P 0.0 d8 1.86[0.41-4.36]/P3P 0.0 d8xd 0.58[0.15-1.48]/P3P 0.0 t3d6 1.55[0.43-3.92]/P3P 0.0 t4d6 1.17[0.34-2.92]/P3P 0.0 t4d6xd 1.37[0.38-3.57]/P3P 0.0
+chi_tilt_1         c2 0.75[0.21-2.02]/P3P 0.0 d8 3.15[0.77-7.83]/P3P 0.0 d8xd 1.26[0.28-3.09]/P3P 0.0 t3d6 3.17[0.85-6.89]/P3P 0.0 t4d6 2.31[0.64-5.56]/P3P 0.0 t4d6xd 2.92[0.72-6.68]/P3P 0.0
+chi_f_1%           c2 0.38[0.07-0.92]/P3P 0.4 d8 0.41[0.09-1.08]/P3P 0.4 d8xd 0.24[0.05-0.60]/P3P 0.5 t3d6 0.40[0.12-1.08]/P3P 0.5 t4d6 0.46[0.10-0.98]/P3P 0.7 t4d6xd 0.40[0.08-0.98]/P3P 0.8
+chi_f_3%           c2 1.13[0.20-2.82]/P3P 1.2 d8 1.38[0.28-3.17]/P3P 1.4 d8xd 0.81[0.15-1.81]/P3P 1.7 t3d6 1.28[0.20-3.01]/P3P 1.7 t4d6 1.16[0.17-2.75]/P3P 1.9 t4d6xd 1.28[0.22-2.81]/P3P 2.5
+chi_map_1          c2 4.51[1.68-9.59]/P3P 5.2 d8 3.44[1.34-7.17]/P3P 13.3 d8xd 1.87[0.83-3.51]/P3P 9.1 t3d6 2.86[0.92-6.06]/P3P 12.7 t4d6 2.31[0.97-4.64]/P3P 11.8 t4d6xd 2.31[0.88-4.17]/P3P 19.1
+chi_map_2          c2 8.91[3.67-18.58]/P3P 9.9 d8 7.12[2.44-12.87]/P3P 23.3 d8xd 3.67[1.18-6.81]/P3P 22.8 t3d6 5.68[1.88-11.25]/P3P 26.2 t4d6 4.90[1.86-9.15]/P3P 22.5 t4d6xd 5.13[1.94-9.63]/P3P 39.4
+chi_map_3          c2 13.26[4.82-27.58]/P3P 15.7 d8 10.09[3.58-20.06]/P3P 33.6 d8xd 5.72[1.96-10.46]/P3P 31.3 t3d6 8.67[3.77-17.30]/P3P 31.5 t4d6 8.39[3.60-15.53]/P3P 33.9 t4d6xd 7.73[2.97-14.65]/P3P 50.6
+chi_H_0.5          c2 0.00[0.00-0.00]/P3P 0.0 d8 0.00[0.00-0.00]/P3P 0.0 d8xd 0.00[0.00-0.00]/P3P 0.0 t3d6 0.00[0.00-0.00]/P3P 0.0 t4d6 0.00[0.00-0.00]/P3P 0.0 t4d6xd 0.00[0.00-0.00]/P3P 0.0
+chi_H_1            c2 0.00[0.00-0.00]/P3P 0.0 d8 0.00[0.00-0.00]/P3P 0.0 d8xd 0.00[0.00-0.00]/P3P 0.0 t3d6 0.00[0.00-0.00]/P3P 0.0 t4d6 0.00[0.00-0.00]/P3P 0.0 t4d6xd 0.00[0.00-0.00]/P3P 0.0
+thuc_te_map_0      c2 0.45[0.30-0.74]/P3P 0.4 d8 1.12[0.65-2.42]/P3P 1.2 d8xd 0.42[0.21-0.98]/P3P 0.7 t3d6 1.08[0.52-2.39]/P3P 1.0 t4d6 0.80[0.43-1.84]/P3P 1.1 t4d6xd 0.87[0.49-2.14]/P3P 1.8
+thuc_te_map_0.5    c2 2.53[0.92-5.54]/P3P 2.7 d8 2.06[0.92-4.50]/P3P 6.2 d8xd 1.07[0.43-2.00]/P3P 5.4 t3d6 1.93[0.75-3.65]/P3P 5.7 t4d6 1.44[0.64-2.65]/P3P 6.5 t4d6xd 1.63[0.75-3.03]/P3P 11.6
+thuc_te_map_1      c2 5.21[1.75-10.39]/P3P 5.9 d8 3.66[1.49-7.37]/P3P 12.5 d8xd 1.99[0.85-3.49]/P3P 11.4 t3d6 3.23[1.29-6.05]/P3P 12.4 t4d6 2.80[1.08-5.11]/P3P 11.9 t4d6xd 2.33[0.91-4.37]/P3P 20.0
+thuc_te_map_1.5    c2 7.29[2.74-14.73]/P3P 8.6 d8 5.46[2.05-10.80]/P3P 20.5 d8xd 2.89[1.11-5.21]/P3P 15.7 t3d6 4.43[1.64-8.55]/P3P 16.7 t4d6 3.89[1.63-7.25]/P3P 17.7 t4d6xd 3.70[1.51-7.21]/P3P 33.2
+thuc_te_map_2      c2 8.68[2.90-19.50]/P3P 9.7 d8 7.03[2.58-14.37]/P3P 26.6 d8xd 3.75[1.41-6.89]/P3P 19.6 t3d6 5.84[2.50-10.64]/P3P 20.7 t4d6 4.79[1.67-8.75]/P3P 23.0 t4d6xd 5.08[1.77-9.43]/P3P 43.0
+thuc_te_map_3      c2 12.82[4.62-27.88]/P3P 15.4 d8 9.75[4.11-20.20]/P3P 35.3 d8xd 5.77[2.23-10.72]/P3P 34.0 t3d6 8.78[3.45-17.28]/P3P 31.5 t4d6 7.65[3.13-14.40]/P3P 32.5 t4d6xd 7.71[2.71-14.72]/P3P 53.0
+thuc_te_map_4      c2 16.72[6.42-35.28]/P3P 20.7 d8 12.80[4.55-28.62]/P3P 42.3 d8xd 8.26[3.42-14.54]/P3P 37.2 t3d6 11.43[4.44-22.76]/P3P 39.5 t4d6 9.72[3.89-19.44]/P3P 45.9 t4d6xd 10.61[4.47-21.90]/P3P 52.0
+thuc dia: {'c2': 0.5832710683243547, 'd8': 2.220416703496283, 'd8xd': 1.3756788183822666, 't3d6': 2.7023735914982634, 't4d6': 0.5799729283715442, 't4d6xd': 2.27556284484196}
+phan vi thuc dia thuc_te_map_0 {'c2': 0.75, 'd8': 0.87, 'd8xd': 0.98, 't3d6': 0.93, 't4d6': 0.3, 't4d6xd': 0.91, '_loglik': -2.93}
+phan vi thuc dia thuc_te_map_0.5 {'c2': 0.04, 'd8': 0.55, 'd8xd': 0.7, 't3d6': 0.74, 't4d6': 0.08, 't4d6xd': 0.74, '_loglik': -2.21}
+phan vi thuc dia thuc_te_map_1 {'c2': 0.01, 'd8': 0.21, 'd8xd': 0.28, 't3d6': 0.41, 't4d6': 0.02, 't4d6xd': 0.48, '_loglik': -5.52}
+phan vi thuc dia thuc_te_map_1.5 {'c2': 0.0, 'd8': 0.11, 'd8xd': 0.17, 't3d6': 0.23, 't4d6': 0.01, 't4d6xd': 0.22, '_loglik': -8.86}
+phan vi thuc dia thuc_te_map_2 {'c2': 0.0, 'd8': 0.09, 'd8xd': 0.1, 't3d6': 0.11, 't4d6': 0.01, 't4d6xd': 0.16, '_loglik': -11.03}
+phan vi thuc dia thuc_te_map_3 {'c2': 0.0, 'd8': 0.03, 'd8xd': 0.04, 't3d6': 0.07, 't4d6': 0.0, 't4d6xd': 0.08, '_loglik': -15.32}
+phan vi thuc dia thuc_te_map_4 {'c2': 0.0, 'd8': 0.01, 'd8xd': 0.03, 't3d6': 0.04, 't4d6': 0.0, 't4d6xd': 0.03, '_loglik': -18.06}

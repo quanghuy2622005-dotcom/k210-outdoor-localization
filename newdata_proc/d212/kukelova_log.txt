@@ -1,0 +1,12 @@
+c2      Kukelova-2d 1.31 m (p90 2.89, H 5.72 do 6.10, giai 100%) | TB 3 cap 7.03 | de xuat 0.58 | Snellius 1.11 | P3P 1.00
+t3d6    Kukelova-2d 2.18 m (p90 2.97, H 12.94 do 13.00, giai 100%) | TB 3 cap 3.02 | de xuat 3.44 | Snellius 11.96 | P3P 12.25
+t4d6    Kukelova-2d 0.82 m (p90 1.37, H 17.93 do 17.50, giai 100%) | TB 3 cap 0.98 | de xuat 1.24 | Snellius 8.01 | P3P 8.43
+t4d6xd  Kukelova-2d 2.86 m (p90 3.70, H 16.99 do 17.50, giai 100%) | TB 3 cap 2.84 | de xuat 3.05 | Snellius 6.90 | P3P 6.86
+d8      Kukelova-2d 3.77 m (p90 4.91, H 14.55 do 14.75, giai 100%) | TB 3 cap 3.96 | de xuat 4.86 | Snellius 9.16 | P3P 9.37
+d8xd    Kukelova-2d 4.30 m (p90 4.69, H 14.18 do 14.75, giai 100%) | TB 3 cap 4.54 | de xuat 4.05 | Snellius 7.65 | P3P 6.57
+chi_px_2       c2 0.54 t3d6 0.45 t4d6 0.36 t4d6xd 0.38 d8 0.53 d8xd 0.16
+chi_tilt_0.5   c2 1.10 t3d6 1.63 t4d6 1.53 t4d6xd 1.66 d8 2.03 d8xd 0.88
+chi_f_1%       c2 0.42 t3d6 0.34 t4d6 0.39 t4d6xd 0.44 d8 0.46 d8xd 0.28
+chi_map_1      c2 3.16 t3d6 2.16 t4d6 2.27 t4d6xd 2.16 d8 2.42 d8xd 1.74
+thuc_te_map_0  c2 0.99 t3d6 1.16 t4d6 0.96 t4d6xd 0.96 d8 1.28 d8xd 0.54
+thuc_te_map_1  c2 3.59 t3d6 2.62 t4d6 2.38 t4d6xd 2.45 d8 2.94 d8xd 1.88

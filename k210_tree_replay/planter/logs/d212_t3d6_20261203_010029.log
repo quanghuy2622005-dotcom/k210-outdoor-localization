@@ -1,0 +1,4 @@
+#FLASH free 1280 KB | ['trp_d7ffa02d_replay.bin', 'd212_t4d6_2097f297_replay.bin', 'kpu_markers_1c5ddda6096f.kmodel', 'trp_d7ffa02d_f000.jpg', 'trp_d7ffa02d_f001.jpg', 'trp_d7ffa02d_f002.jpg', 'trp_d7ffa02d_f003.jpg', 'trp_d7ffa02d_f004.jpg', 'trp_d7ffa02d_f005.jpg', 'trp_d7ffa02d_f006.jpg', 'trp_d7ffa02d_f007.jpg', 'trp_d7ffa02d_f008.jpg', 'trp_d7ffa02d_f009.jpg', 'trp_d7ffa02d_f010.jpg', 'trp_d7ffa02d_f011.jpg', 'trp_d7ffa02d_f012.jpg', 'trp_d7ffa02d_f013.jpg', 'trp_d7ffa02d_f014.jpg', 'trp_d7ffa02d_f015.jpg', 'trp_d7ffa02d_f016.jpg', 'trp_d7ffa02d_f017.jpg', 'trp_d7ffa02d_f018.jpg', 'trp_d7ffa02d_f019.jpg', 'planter_40e26070ef8a.kmodel', 'trp_cur.jpg', 'planter_746341e0f329.kmodel', 'freq.conf', 'main.py', 'kpu_markers_412635d3561d.kmodel']
+#HEAP kpu_net __del__
+215424
+#MODEL /flash/planter_746341e0f329.kmodel da co san sha256=746341e0f3295311dd3db286e4f7bd27059b4cddebb12e9b439090e709d6445d

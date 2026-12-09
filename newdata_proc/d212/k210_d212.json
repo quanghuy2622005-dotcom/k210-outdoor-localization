@@ -1,0 +1,95 @@
+{
+ "t4d6": {
+  "log": "d212_t4d6_20261203_004449.log",
+  "frames": 60,
+  "solved": 60,
+  "status": {
+   "TRACK": 57,
+   "INIT": 3
+  },
+  "k210_median": 1.0753476710712315,
+  "k210_p90": 1.9572853272610915,
+  "k210_H_mean": 17.69505,
+  "laptop_median": 0.9859953162094491,
+  "laptop_H_mean": 17.69505,
+  "board_vs_laptop_pos_median": 0.2744737133511698,
+  "board_vs_laptop_pos_max": 0.5560214042677584,
+  "board_vs_laptop_H_max": 0.12585886977918648,
+  "same_status": 1.0,
+  "ndet_mean": 4.033333333333333,
+  "ms_track": {
+   "pix_to_ai": 4.6,
+   "kpu": 5.3,
+   "decode": 5.7,
+   "imu": 52.2,
+   "assoc_solve": 15.1,
+   "total": 83.8
+  },
+  "ms_init_median": 1229.5,
+  "n_init": 3,
+  "imu_ms_per_sample": 0.20465116279069767,
+  "imu_cpu_share_400Hz": 0.08186046511627908
+ },
+ "t3d6": {
+  "log": "d212_t3d6_20261203_010630.log",
+  "frames": 60,
+  "solved": 60,
+  "status": {
+   "TRACK": 56,
+   "INIT": 4
+  },
+  "k210_median": 1.2485944416149886,
+  "k210_p90": 2.080043600575238,
+  "k210_H_mean": 12.851333333333335,
+  "laptop_median": 1.1385042660925864,
+  "laptop_H_mean": 12.851333333333335,
+  "board_vs_laptop_pos_median": 0.24440941701757274,
+  "board_vs_laptop_pos_max": 0.7656930006752074,
+  "board_vs_laptop_H_max": 0.13931693621324293,
+  "same_status": 1.0,
+  "ndet_mean": 4.033333333333333,
+  "ms_track": {
+   "pix_to_ai": 4.6,
+   "kpu": 5.3,
+   "decode": 5.8,
+   "imu": 51.2,
+   "assoc_solve": 17.1,
+   "total": 85.05
+  },
+  "ms_init_median": 1322.9,
+  "n_init": 4,
+  "imu_ms_per_sample": 0.19644268774703558,
+  "imu_cpu_share_400Hz": 0.07857707509881423
+ },
+ "d8": {
+  "log": "d212_d8_20261203_012122.log",
+  "frames": 60,
+  "solved": 60,
+  "status": {
+   "TRACK": 52,
+   "INIT": 8
+  },
+  "k210_median": 1.3499279151315409,
+  "k210_p90": 2.686925915453556,
+  "k210_H_mean": 14.271166666666666,
+  "laptop_median": 1.043241923431772,
+  "laptop_H_mean": 14.271166666666666,
+  "board_vs_laptop_pos_median": 0.3666767256519564,
+  "board_vs_laptop_pos_max": 0.9938533909563438,
+  "board_vs_laptop_H_max": 0.10805055791747442,
+  "same_status": 1.0,
+  "ndet_mean": 4.116666666666666,
+  "ms_track": {
+   "pix_to_ai": 4.6,
+   "kpu": 5.3,
+   "decode": 5.8,
+   "imu": 39.15,
+   "assoc_solve": 18.3,
+   "total": 74.4
+  },
+  "ms_init_median": 1427.75,
+  "n_init": 8,
+  "imu_ms_per_sample": 0.19842105263157897,
+  "imu_cpu_share_400Hz": 0.07936842105263159
+ }
+}

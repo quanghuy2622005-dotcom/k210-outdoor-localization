@@ -1,0 +1,13 @@
+c2      Snellius 1.11 m (p90 1.18, H 5.98 do 6.10) | de xuat 0.58 | P3P 1.00 | Tienstra-LS max 4.1e-13 m
+t3d6    Snellius 11.96 m (p90 12.27, H 13.57 do 13.00) | de xuat 3.44 | P3P 12.25 | Tienstra-LS max 7.2e-13 m
+t4d6    Snellius 8.01 m (p90 8.38, H 18.71 do 17.50) | de xuat 1.24 | P3P 8.43 | Tienstra-LS max 7.9e-13 m
+t4d6xd  Snellius 6.90 m (p90 7.61, H 16.33 do 17.50) | de xuat 3.05 | P3P 6.86 | Tienstra-LS max 2.0e-12 m
+d8      Snellius 9.16 m (p90 9.32, H 14.52 do 14.75) | de xuat 4.86 | P3P 9.37 | Tienstra-LS max 3.7e-12 m
+d8xd    Snellius 7.65 m (p90 7.89, H 13.14 do 14.75) | de xuat 4.05 | P3P 6.57 | Tienstra-LS max 7.6e-13 m
+Snellius m/px: {'c2': 0.235, 't3d6': 0.67, 't4d6': 0.696, 't4d6xd': 1.323, 'd8': 0.77, 'd8xd': 0.517}
+chi_px_2       c2 0.33 t3d6 0.91 t4d6 0.95 t4d6xd 1.81 d8 1.07 d8xd 0.72
+chi_tilt_0.5   c2 0.07 t3d6 0.13 t4d6 0.18 t4d6xd 0.17 d8 0.15 d8xd 0.16
+chi_f_1%       c2 0.43 t3d6 0.51 t4d6 0.59 t4d6xd 0.81 d8 0.42 d8xd 0.57
+chi_map_1      c2 4.98 t3d6 12.08 t4d6 10.57 t4d6xd 21.50 d8 13.17 d8xd 13.37
+thuc_te_map_0  c2 0.41 t3d6 0.97 t4d6 0.97 t4d6xd 1.80 d8 1.10 d8xd 0.79
+thuc_te_map_1  c2 5.34 t3d6 12.32 t4d6 11.83 t4d6xd 21.86 d8 12.75 d8xd 12.89

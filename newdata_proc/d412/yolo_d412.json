@@ -1,0 +1,134 @@
+{
+ "t3d6": {
+  "detection": {
+   "frames": 510,
+   "tp": 2004,
+   "fp": 281,
+   "fn": 36,
+   "precision": 0.8770240700218819,
+   "recall": 0.9823529411764705,
+   "det_per_frame": 4.480392156862745,
+   "point_err_px_median": 7.474333104480879,
+   "point_err_px_p95": 17.997812640477893
+  },
+  "localization": {
+   "frames": 510,
+   "solved": 478,
+   "coverage": 0.9372549019607843,
+   "status": {
+    "TRACK": 458,
+    "INIT": 20,
+    "LOST": 32,
+    "FEW": 0
+   },
+   "assoc_correct": 1.0,
+   "assoc_wrong": 0,
+   "yolo_median": 2.1629049664666415,
+   "yolo_p90": 3.0656639983991005,
+   "yolo_H_mean": 12.753016029534216,
+   "hand_same_median": 3.0126425219082966,
+   "hand_all_median": 3.0032931374776313,
+   "hand_all_p90": 3.444086516548921,
+   "yolo_err_correct_assoc_median": 2.1629049664666415
+  }
+ },
+ "t4d6": {
+  "detection": {
+   "frames": 549,
+   "tp": 2186,
+   "fp": 255,
+   "fn": 10,
+   "precision": 0.8955346169602622,
+   "recall": 0.9954462659380692,
+   "det_per_frame": 4.446265938069216,
+   "point_err_px_median": 9.036964743073156,
+   "point_err_px_p95": 17.4504382821651
+  },
+  "localization": {
+   "frames": 549,
+   "solved": 541,
+   "coverage": 0.9854280510018215,
+   "status": {
+    "TRACK": 531,
+    "INIT": 10,
+    "LOST": 8,
+    "FEW": 0
+   },
+   "assoc_correct": 0.9963031423290203,
+   "assoc_wrong": 2,
+   "yolo_median": 2.07917573340187,
+   "yolo_p90": 2.773519253557574,
+   "yolo_H_mean": 17.275048531017287,
+   "hand_same_median": 1.3766257514551299,
+   "hand_all_median": 1.3761526389146943,
+   "hand_all_p90": 1.5183535332482596,
+   "yolo_err_correct_assoc_median": 2.0787721111824107
+  }
+ },
+ "d8": {
+  "detection": {
+   "frames": 517,
+   "tp": 2061,
+   "fp": 308,
+   "fn": 7,
+   "precision": 0.8699873364288729,
+   "recall": 0.996615087040619,
+   "det_per_frame": 4.582205029013539,
+   "point_err_px_median": 6.463054560558127,
+   "point_err_px_p95": 14.609816335998083
+  },
+  "localization": {
+   "frames": 517,
+   "solved": 511,
+   "coverage": 0.988394584139265,
+   "status": {
+    "TRACK": 503,
+    "INIT": 8,
+    "LOST": 6,
+    "FEW": 0
+   },
+   "assoc_correct": 1.0,
+   "assoc_wrong": 0,
+   "yolo_median": 2.710831766969379,
+   "yolo_p90": 4.396893190369447,
+   "yolo_H_mean": 14.512904249432877,
+   "hand_same_median": 1.899165534129923,
+   "hand_all_median": 1.8978634160865655,
+   "hand_all_p90": 2.3890907798005143,
+   "yolo_err_correct_assoc_median": 2.710831766969379
+  }
+ },
+ "t4d6xd": {
+  "detection": {
+   "frames": 431,
+   "tp": 901,
+   "fp": 722,
+   "fn": 392,
+   "precision": 0.5551447935921133,
+   "recall": 0.6968290796597061,
+   "det_per_frame": 3.765661252900232,
+   "point_err_px_median": 12.149134845376304,
+   "point_err_px_p95": 23.779738023275257
+  },
+  "localization": {
+   "frames": 431,
+   "solved": 188,
+   "coverage": 0.4361948955916473,
+   "status": {
+    "TRACK": 125,
+    "INIT": 63,
+    "LOST": 206,
+    "FEW": 37
+   },
+   "assoc_correct": 0.7925531914893617,
+   "assoc_wrong": 39,
+   "yolo_median": 2.872848784290235,
+   "yolo_p90": 13.425220450137015,
+   "yolo_H_mean": 16.920022615005287,
+   "hand_same_median": 2.7300024039507926,
+   "hand_all_median": 2.739488272236138,
+   "hand_all_p90": 3.0803588917544475,
+   "yolo_err_correct_assoc_median": 2.7433669374551286
+  }
+ }
+}

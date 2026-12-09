@@ -1,0 +1,74 @@
+{
+ "config": {
+  "classes": [
+   "planter",
+   "unused1",
+   "unused2"
+  ],
+  "input_size": [
+   224,
+   224
+  ],
+  "camera_size": [
+   320,
+   240
+  ],
+  "output_shape": [
+   24,
+   14,
+   14
+  ],
+  "anchor_num": 3,
+  "anchors": [
+   0.44999998807907104,
+   0.3799999952316284,
+   0.6000000238418579,
+   0.47999998927116394,
+   0.8199999928474426,
+   0.6200000047683716
+  ],
+  "threshold": 0.6,
+  "nms": 0.3,
+  "parameters": 99944,
+  "kmodel_bytes": 106024,
+  "best_epoch": 60,
+  "train_images": 1837,
+  "validation_images": 322,
+  "test_images": 322,
+  "epochs": 60,
+  "training_seconds": 768,
+  "notes": [
+   "Nhan tu dong tu template matching, chua duoc nguoi duyet.",
+   "1 video, 1 vi tri dung: chua chung minh tong quat hoa.",
+   "Chia train/val/test theo doan thoi gian cua cung 1 video."
+  ]
+ },
+ "val": {
+  "images": 322,
+  "threshold": 0.6,
+  "tp": 1448,
+  "fp": 54,
+  "fn": 0,
+  "precision": 0.9640479360852197,
+  "recall": 1.0,
+  "f1": 0.9816949152542372,
+  "exact_three_fraction": 0.0,
+  "mean_matched_iou": 0.8522172258898475,
+  "matched_bbox_center_error_original_px_mean": 0.4742667223806724,
+  "matched_bbox_center_error_original_px_p95": 1.0276505262016662
+ },
+ "test": {
+  "images": 322,
+  "threshold": 0.6,
+  "tp": 1448,
+  "fp": 54,
+  "fn": 0,
+  "precision": 0.9640479360852197,
+  "recall": 1.0,
+  "f1": 0.9816949152542372,
+  "exact_three_fraction": 0.0,
+  "mean_matched_iou": 0.8522172258898475,
+  "matched_bbox_center_error_original_px_mean": 0.4742667223806724,
+  "matched_bbox_center_error_original_px_p95": 1.0276505262016662
+ }
+}
